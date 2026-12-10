@@ -1,1 +1,1 @@
-# dv2-bank-demo
+# Banking_DataVault_2.0_Snowflake
