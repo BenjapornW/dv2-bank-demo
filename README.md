@@ -4,6 +4,8 @@ A hands-on **Data Vault 2.0** implementation in **Snowflake** modeled around an 
 
 ## Architecture
 
+![Data Vault 2.0 Architecture](./dv2-architecture.svg)
+
 - **`LANDING`**: Raw source tables (`CORE_CUSTOMERS`, `CORE_ACCOUNTS`, `CRM_CUSTOMERS`, `LOAN_CUSTOMERS`).
 - **`STAGE`**: Views that cleanse keys and generate SHA-256 **Hash Keys** and **Hash Diffs**.
 - **`RAW_VAULT`**: Insert-only **Hubs** (`HUB_CUSTOMER`, `HUB_ACCOUNT`, `HUB_LOAN`), **Links** (`LINK_CUSTOMER_ACCOUNT`, `LINK_CUSTOMER_LOAN`), and **Satellites** (`SAT_CUSTOMER_CORE`, `SAT_CUSTOMER_CRM`, `SAT_ACCOUNT`, `SAT_LOAN`, `SAT_CUSTOMER_RISK`).
